@@ -1,6 +1,6 @@
-Welcome to the
+Welcome to the IDNET wiki!
 
 # Intelligence Defined Networking
 
-wiki!
-
+Table of Contents:
+- Mission Statement
